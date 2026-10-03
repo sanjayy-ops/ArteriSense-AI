@@ -1,0 +1,57 @@
+{
+  "numeric_features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak"
+  ],
+  "categorical_features": [
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "engineered_features": [
+    "rpp",
+    "duke_proxy",
+    "chol_age_ratio"
+  ],
+  "cols_to_scale": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "rpp",
+    "duke_proxy",
+    "chol_age_ratio"
+  ],
+  "all_feature_cols": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal",
+    "rpp",
+    "duke_proxy",
+    "chol_age_ratio"
+  ],
+  "target_col": "target",
+  "n_train": 242,
+  "n_test": 61,
+  "prevalence_train": 0.45454545454545453,
+  "prevalence_test": 0.45901639344262296
+}
