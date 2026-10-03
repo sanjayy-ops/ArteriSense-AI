@@ -1,4 +1,4 @@
-name: AngioTwin AI CI
+name: ArteriSense AI CI
 
 on:
   push:

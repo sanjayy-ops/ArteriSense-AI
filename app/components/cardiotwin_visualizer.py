@@ -1,6 +1,6 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
-Module: app/components/cardiotwin_visualizer.py
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+Module: app/components/arterisense_visualizer.py
 Description: Interactive 3D/Vector anatomical heart risk & coronary stenosis visualizer.
 """
 
@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 import numpy as np
 
 
-def render_cardiotwin_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150):
+def render_arterisense_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150):
     """
     Renders an interactive 3D coronary vascular tree & myocardial perfusion map:
     - ca: Fluoroscopy major vessels count (0-3) -> Stenosis color coding on LAD, RCA, LCx
@@ -113,7 +113,7 @@ def render_cardiotwin_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150
     pain_type = cp_labels.get(cp, "Unspecified")
 
     fig.update_layout(
-        title=f"CardioTwin™ 3D Coronary Perfusion Twin | Vessels Stenosed: {ca}/3 | Symptom: {pain_type}",
+        title=f"ArteriSense™ 3D Coronary Perfusion Twin | Vessels Stenosed: {ca}/3 | Symptom: {pain_type}",
         template="plotly_dark",
         scene=dict(
             xaxis=dict(showbackground=False, showgrid=False, zeroline=False, showticklabels=False, title=''),

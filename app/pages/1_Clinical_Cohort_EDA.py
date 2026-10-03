@@ -1,5 +1,5 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/1_Clinical_Cohort_EDA.py
 Description: Exploratory clinical epidemiology, biomarker distributions, and bivariate correlations.
 """
@@ -17,7 +17,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 from components.metric_cards import apply_custom_clinical_theme
 
-st.set_page_config(page_title="Cohort EDA | AngioTwin AI", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Cohort EDA | ArteriSense AI", page_icon="📊", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("📊 Clinical Cohort Epidemiology & EDA")

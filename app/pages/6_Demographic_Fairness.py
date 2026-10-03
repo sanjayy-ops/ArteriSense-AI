@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/6_Demographic_Fairness.py
 Description: Demographic fairness auditing (FairML), sex-stratified FNR parity & 4/5ths rule compliance.
 """
@@ -19,14 +19,14 @@ sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 from components.metric_cards import apply_custom_clinical_theme
 from fairness_auditor import audit_demographic_fairness
 
-st.set_page_config(page_title="Demographic Fairness | AngioTwin AI", page_icon="⚖️", layout="wide")
+st.set_page_config(page_title="Demographic Fairness | ArteriSense AI", page_icon="⚖️", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("⚖️ Demographic Fairness & Bias Auditing (FairML)")
 st.markdown("""
 In cardiology, female patients presenting with coronary ischemia frequently experience atypical symptoms, 
 leading to significant historic underdiagnosis and elevated **False Negative Rates (FNR)**. 
-AngioTwin AI embeds automated FairML auditing against the **Four-Fifths (80%) Rule** and False Negative Disparity.
+ArteriSense AI embeds automated FairML auditing against the **Four-Fifths (80%) Rule** and False Negative Disparity.
 """)
 
 DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "data", "processed", "cleaned_heart.csv")

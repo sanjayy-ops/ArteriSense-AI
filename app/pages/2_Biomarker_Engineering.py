@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/2_Biomarker_Engineering.py
 Description: Clinical biomarker engineering, Rate-Pressure Product (RPP), and Duke Treadmill Score proxy.
 """
@@ -17,7 +17,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 from components.metric_cards import apply_custom_clinical_theme
 
-st.set_page_config(page_title="Biomarker Engineering | AngioTwin AI", page_icon="🧪", layout="wide")
+st.set_page_config(page_title="Biomarker Engineering | ArteriSense AI", page_icon="🧪", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("🧪 Hemodynamic & Exercise Biomarker Engineering")

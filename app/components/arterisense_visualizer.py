@@ -1,6 +1,6 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
-Module: app/components/angiotwin_visualizer.py
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+Module: app/components/arterisense_visualizer.py
 Description: Interactive 3D/Vector anatomical heart risk & coronary stenosis visualizer.
 """
 
@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 import numpy as np
 
 
-def render_angiotwin_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150):
+def render_arterisense_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150):
     """
     Renders an interactive 3D coronary vascular tree & myocardial perfusion map:
     - ca: Fluoroscopy major vessels count (0-3) -> Stenosis color coding on LAD, RCA, LCx
@@ -103,7 +103,7 @@ def render_angiotwin_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150)
 
     fig.update_layout(
         title=dict(
-            text=f"<b>AngioTwin™ 3D Coronary Artery Digital Twin</b> (Vessels with Stenosis: <b>{ca}/3</b>)",
+            text=f"<b>ArteriSense™ 3D Coronary Artery Digital Twin</b> (Vessels with Stenosis: <b>{ca}/3</b>)",
             font=dict(color='#f8fafc', size=15)
         ),
         paper_bgcolor='rgba(15, 23, 42, 0.95)',
@@ -131,5 +131,6 @@ def render_angiotwin_coronary_map(ca=0, oldpeak=0.0, slope=0, cp=0, thalach=150)
 
     return fig
 
-# Backward compatibility alias
-render_cardiotwin_coronary_map = render_angiotwin_coronary_map
+# Backward compatibility aliases
+render_angiotwin_coronary_map = render_arterisense_coronary_map
+render_cardiotwin_coronary_map = render_arterisense_coronary_map

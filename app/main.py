@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/main.py
 Description: Main application landing hub, architectural overview, and clinical navigation.
 """
@@ -15,7 +15,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), "..", "app"))
 from components.metric_cards import apply_custom_clinical_theme
 
 st.set_page_config(
-    page_title="AngioTwin AI | Clinical Decision Twin",
+    page_title="ArteriSense AI | Clinical Decision Twin",
     page_icon="🫀",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -32,7 +32,7 @@ st.markdown("""
             <span class="clinical-badge badge-emerald">5-FOLD STRATIFIED CV VALIDATED</span>
             <span class="clinical-badge badge-amber">FDA SAMD RESEARCH ARCHITECTURE</span>
             <h1 style="font-size: 34px; margin-top: 10px; margin-bottom: 4px; font-weight: 800;">
-                🫀 AngioTwin AI: Clinical Coronary Decision Twin & Actionable Recourse Platform
+                🫀 ArteriSense AI: Clinical Coronary Decision Twin & Actionable Recourse Platform
             </h1>
             <p style="font-size: 15px; color: #94a3b8; max-width: 900px; line-height: 1.5;">
                 An explainable, multi-physics cardiovascular decision-support system modeling coronary artery disease. 
@@ -117,7 +117,7 @@ with c2:
 with c3:
     st.markdown("""
     <div class="clinical-card" style="min-height: 200px;">
-        <h4 style="color: #00f0ff; margin-bottom: 6px;">3. AngioTwin™ 3D Coronary Schema</h4>
+        <h4 style="color: #00f0ff; margin-bottom: 6px;">3. ArteriSense™ 3D Coronary Schema</h4>
         <p style="font-size: 12px; color: #cbd5e1; line-height: 1.5;">
             Projects tabular fluoroscopy major vessels (<code>ca</code>) and ST depression (<code>oldpeak</code>) 
             onto an interactive 3D coronary arterial architecture (LAD, RCA, LCx).
@@ -164,7 +164,7 @@ with c6:
     </div>
     """, unsafe_allow_html=True)
 
-st.sidebar.title("AngioTwin AI Navigation")
+st.sidebar.title("ArteriSense AI Navigation")
 st.sidebar.info("Select an intelligence module from the pages above to explore the clinical decision support system.")
 st.sidebar.markdown("""
 ---

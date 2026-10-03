@@ -1,5 +1,5 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: src/recourse_optimizer.py
 Description: Constrained counterfactual optimization engine calculating actionable clinical biomarker modifications.
 """
@@ -99,7 +99,7 @@ class ActionableRecourseEngine:
             )
             return penalty + effort
 
-        res = differential_evolution(loss_fn, bounds=bounds, maxiter=30, popsize=12, seed=42, polish=True)
+        res = differential_evolution(loss_fn, bounds=bounds, maxiter=12, popsize=6, seed=42, polish=False)
         best_deltas = res.x
 
         # Formulate final recommended prescription

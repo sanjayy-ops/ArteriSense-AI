@@ -1,5 +1,5 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: src/model_engine.py
 Description: Model training (LR, RF, XGBoost), Stratified 5-Fold CV, Recall-prioritized metrics, and SHAP serialization.
 """

@@ -1,10 +1,10 @@
-# 🫀 AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+# 🫀 ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://streamlit.io/)
 [![XGBoost](https://img.shields.io/badge/XGBoost-EB5424?style=for-the-badge&logo=xgboost&logoColor=white)](https://xgboost.readthedocs.io/)
 [![SHAP](https://img.shields.io/badge/SHAP-Explainable%20AI-00f0ff?style=for-the-badge)](https://shap.readthedocs.io/)
-[![FairML Compliant](https://img.shields.io/badge/FairML-80%25%20Rule%20Passed-10b981?style=for-the-badge)](https://github.com/sanjayy-ops/AngioTwin-AI)
+[![FairML Compliant](https://img.shields.io/badge/FairML-80%25%20Rule%20Passed-10b981?style=for-the-badge)](https://github.com/sanjayy-ops/ArteriSense-AI)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 ---
@@ -13,10 +13,10 @@
 
 Over **99% of open-source cardiovascular ML repositories** follow a cookie-cutter approach: train a basic scikit-learn classifier on the UCI Cleveland dataset, evaluate with accuracy at an arbitrary `0.5` decision cutoff, and display a generic risk score. 
 
-**AngioTwin AI** bridges the gap between theoretical machine learning and **hospital-grade clinical reality**. It introduces an end-to-end clinical decision support platform engineered around:
+**ArteriSense AI** bridges the gap between theoretical machine learning and **hospital-grade clinical reality**. It introduces an end-to-end clinical decision support platform engineered around:
 1. **Prescriptive Actionable Counterfactual Recourse**: Computing the minimal, feasible clinical biomarker modifications needed to shift an ischemic patient into the safety zone.
 2. **Asymmetric Cost-Utility Threshold Optimization**: Formal Decision Curve Analysis weighting false negatives $20\times$ more heavily than false positives ($C_{FN}:C_{FP} = 20:1$).
-3. **AngioTwin™ 3D Coronary Artery Digital Twin**: Visualizing fluoroscopy vessel calcification (`ca`) and subendocardial ST depression (`oldpeak`) directly across the Left Anterior Descending (LAD), Right Coronary Artery (RCA), and Left Circumflex (LCx) branches.
+3. **ArteriSense™ 3D Coronary Artery Digital Twin**: Visualizing fluoroscopy vessel calcification (`ca`) and subendocardial ST depression (`oldpeak`) directly across the Left Anterior Descending (LAD), Right Coronary Artery (RCA), and Left Circumflex (LCx) branches.
 4. **Physician SBAR Clinical Report & Local SHAP Waterfall**: Generating structured medical handoff notes (*Situation, Background, Assessment, Recommendation*) tied to patient-level attribution.
 5. **Demographic Bias & FairML Auditing**: Testing Disparate Impact and sex-stratified False Negative Rate (FNR) parity to eliminate historical female underdiagnosis in atypical angina.
 6. **Parametric Stress ECG Waveform Synthesizer**: Continuous Lead II electrophysiological waveform simulation reflecting ischemic ST depression in millimeters and slope.
@@ -60,7 +60,7 @@ Over **99% of open-source cardiovascular ML repositories** follow a cookie-cutte
 ```
 
 ### 1. Actionable Counterfactual Recourse (Prescriptive AI)
-Traditional models inform patients *what* their risk is, but offer zero mathematical guidance on *how to fix it*. AngioTwin AI solves the inverse constrained optimization problem:
+Traditional models inform patients *what* their risk is, but offer zero mathematical guidance on *how to fix it*. ArteriSense AI solves the inverse constrained optimization problem:
 $$\min_{\boldsymbol{\delta}} \left[ \mathcal{L}(f(\mathbf{x} + \boldsymbol{\delta}), \tau_{\text{target}}) + \lambda \|\boldsymbol{\delta}\|_{\text{clinical}} \right]$$
 Subject to strict clinical feasibility bounds:
 * Blood Pressure ($\Delta \text{trestbps} \in [-40, 0]$ mmHg)
@@ -72,10 +72,10 @@ Subject to strict clinical feasibility bounds:
 ### 2. Asymmetric Clinical Cost-Utility Optimization
 A standard $0.5$ classification cutoff in healthcare assumes a False Negative (sending a patient with unstable ischemia home to suffer a fatal myocardial infarction) equals the cost of a False Positive (an unnecessary stress echocardiogram).
 $$\text{Total Loss}(\tau) = C_{FN} \times FN(\tau) + C_{FP} \times FP(\tau)$$
-With $C_{FN}:C_{FP} = 20:1$, AngioTwin AI shifts the operating cutoff to $\tau^* \approx 0.28$, optimizing **Standardized Net Clinical Benefit** via Decision Curve Analysis (DCA):
+With $C_{FN}:C_{FP} = 20:1$, ArteriSense AI shifts the operating cutoff to $\tau^* \approx 0.28$, optimizing **Standardized Net Clinical Benefit** via Decision Curve Analysis (DCA):
 $$\text{Net Benefit}(\tau) = \frac{TP}{N} - \frac{FP}{N} \left( \frac{\tau}{1 - \tau} \right)$$
 
-### 3. AngioTwin™ 3D Coronary Artery Digital Twin
+### 3. ArteriSense™ 3D Coronary Artery Digital Twin
 Maps fluoroscopy vessels with $\ge 50\%$ diameter stenosis (`ca`: 0-3) and exercise ST depression (`oldpeak`) onto an interactive 3D myocardial vascular tree:
 * **LAD (Left Anterior Descending)**: Interventricular septal perfusion (stenosis mapped if $ca \ge 1$).
 * **RCA (Right Coronary Artery)**: Inferior wall & right ventricular supply (stenosis mapped if $ca \ge 2$).
@@ -90,7 +90,7 @@ Auto-generates standardized hospital handoff documentation:
 * **Recommendation**: Concrete clinical pathway (invasive coronary angiography vs stress imaging vs aggressive statin titration).
 
 ### 5. FairML Demographic Bias & FNR Parity
-Historic cardiology clinical practice suffers from substantial female underdiagnosis due to atypical symptoms. AngioTwin AI includes embedded compliance auditing:
+Historic cardiology clinical practice suffers from substantial female underdiagnosis due to atypical symptoms. ArteriSense AI includes embedded compliance auditing:
 * **Disparate Impact Ratio**: Female vs Male selection rate parity audited against the EEOC Four-Fifths Rule ($0.80 \le \text{DIR} \le 1.25$).
 * **False Negative Rate (FNR) Parity**: Guarantees female sensitivity remains $\ge 90\%$ at $\tau^* = 0.28$.
 
@@ -117,13 +117,13 @@ Evaluated across the **UCI Cleveland Cardiovascular Cohort (N = 303)** with stri
 ## 🏗️ Repository Architecture
 
 ```
-AngioTwin-AI/
+ArteriSense-AI/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml                        # Automated testing & code verification
 ├── app/
 │   ├── components/
-│   │   ├── angiotwin_visualizer.py       # 3D interactive coronary artery map
+│   │   ├── arterisense_visualizer.py       # 3D interactive coronary artery map
 │   │   ├── metric_cards.py               # Medical HUD styling & risk gauge
 │   │   └── sbar_report_generator.py      # Physician SBAR note synthesizer
 │   ├── pages/
@@ -173,8 +173,8 @@ AngioTwin-AI/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/sanjayy-ops/AngioTwin-AI.git
-cd AngioTwin-AI
+git clone https://github.com/sanjayy-ops/ArteriSense-AI.git
+cd ArteriSense-AI
 ```
 
 ### 2. Set Up Virtual Environment & Dependencies
@@ -199,7 +199,7 @@ streamlit run app/main.py
 ---
 
 ## 📜 Clinical Disclaimer
-*AngioTwin AI is engineered as an investigational software-as-a-medical-device (SaMD) research prototype. It is designed to assist clinical research and education; all recommendations and counterfactual prescriptions must be verified by a board-certified cardiologist or licensed medical practitioner before clinical deployment.*
+*ArteriSense AI is engineered as an investigational software-as-a-medical-device (SaMD) research prototype. It is designed to assist clinical research and education; all recommendations and counterfactual prescriptions must be verified by a board-certified cardiologist or licensed medical practitioner before clinical deployment.*
 
 ---
 

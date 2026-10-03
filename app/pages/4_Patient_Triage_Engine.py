@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/4_Patient_Triage_Engine.py
 Description: Full-stack clinical patient intake, 3D coronary twin, Lead II ECG, SHAP attributions & SBAR report.
 """
@@ -18,11 +18,11 @@ sys.path.append(os.path.join(os.path.dirname(__file__), "..", "..", "src"))
 sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 
 from components.metric_cards import apply_custom_clinical_theme, render_risk_gauge_indicator, render_medical_hud_card
-from components.angiotwin_visualizer import render_angiotwin_coronary_map
+from components.arterisense_visualizer import render_arterisense_coronary_map
 from components.sbar_report_generator import render_sbar_markdown_display
 from ecg_synthesizer import create_ecg_plot
 
-st.set_page_config(page_title="Patient Triage Engine | AngioTwin AI", page_icon="🫀", layout="wide")
+st.set_page_config(page_title="Patient Triage Engine | ArteriSense AI", page_icon="🫀", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("🫀 Patient Triage & Coronary Digital Twin Engine")
@@ -131,7 +131,7 @@ st.markdown("<hr style='border-color: rgba(255,255,255,0.08); margin: 25px 0;'>"
 res_col1, res_col2 = st.columns([1, 1.4])
 
 with res_col1:
-    fig_gauge = render_risk_gauge_indicator(pred_proba, threshold=tau_optimal)
+    fig_gauge = render_risk_gauge_indicator(pred_proba, optimal_threshold=tau_optimal)
     st.plotly_chart(fig_gauge, use_container_width=True)
 
     action_text = "🚨 URGENT ANGIOGRAM / CARDIOLOGY CONSULT" if pred_proba >= 0.50 else (
@@ -150,7 +150,7 @@ with res_col1:
 
 with res_col2:
     st.markdown("#### 3D Coronary Artery Digital Twin")
-    fig_heart = render_angiotwin_coronary_map(ca=in_ca, oldpeak=in_oldpeak, slope=in_slope, cp=in_cp, thalach=in_thalach)
+    fig_heart = render_arterisense_coronary_map(ca=in_ca, oldpeak=in_oldpeak, slope=in_slope, cp=in_cp, thalach=in_thalach)
     st.plotly_chart(fig_heart, use_container_width=True)
 
 st.markdown("<br>", unsafe_allow_html=True)

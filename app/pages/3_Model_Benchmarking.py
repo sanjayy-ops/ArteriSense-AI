@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/3_Model_Benchmarking.py
 Description: Clinical benchmarking, 5-Fold Stratified Cross Validation, Calibration & Asymmetric Cost-Utility Optimizer.
 """
@@ -19,7 +19,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 from components.metric_cards import apply_custom_clinical_theme
 from cost_utility_solver import optimize_clinical_threshold, compute_decision_curve_analysis
 
-st.set_page_config(page_title="Model Benchmarking | AngioTwin AI", page_icon="📈", layout="wide")
+st.set_page_config(page_title="Model Benchmarking | ArteriSense AI", page_icon="📈", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("📈 Model Benchmarking & Asymmetric Cost-Utility")
@@ -168,7 +168,7 @@ with col_dca:
         fig_dca = go.Figure()
         fig_dca.add_trace(go.Scatter(
             x=dca_df['threshold'], y=dca_df['model_net_benefit'],
-            mode='lines', name='AngioTwin AI Champion',
+            mode='lines', name='ArteriSense AI Champion',
             line=dict(color='#00f0ff', width=3)
         ))
         fig_dca.add_trace(go.Scatter(

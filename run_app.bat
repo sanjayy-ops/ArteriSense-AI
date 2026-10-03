@@ -1,7 +1,7 @@
 @echo off
-title AngioTwin AI Launcher
+title ArteriSense AI Launcher
 echo ========================================================
-echo   AngioTwin AI: Clinical Coronary Decision Twin
+echo   ArteriSense AI: Clinical Coronary Decision Twin
 echo   Actionable Cardiovascular Recourse & Decision Support
 echo ========================================================
 echo.

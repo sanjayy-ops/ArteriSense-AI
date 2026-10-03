@@ -1,0 +1,36 @@
+{
+  "title": "ArteriSense AI | Clinical Decision Twin",
+  "pages_audited": [
+    {
+      "page": "Clinical_Cohort_EDA",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\02_clinical_cohort_eda.png",
+      "errors_detected": []
+    },
+    {
+      "page": "Biomarker_Engineering",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\03_biomarker_engineering.png",
+      "errors_detected": []
+    },
+    {
+      "page": "Model_Benchmarking",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\04_model_benchmarking.png",
+      "errors_detected": []
+    },
+    {
+      "page": "Patient_Triage_Engine",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\05_patient_triage_engine.png",
+      "errors_detected": []
+    },
+    {
+      "page": "Actionable_Recourse",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\06_actionable_recourse.png",
+      "errors_detected": []
+    },
+    {
+      "page": "Demographic_Fairness",
+      "screenshot": "C:\\Users\\sanja\\OneDrive\\Desktop\\ArteriSense-AI\\screenshots\\07_demographic_fairness.png",
+      "errors_detected": []
+    }
+  ],
+  "console_errors": []
+}

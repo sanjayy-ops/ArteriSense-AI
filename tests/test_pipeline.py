@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Automated Test Suite - Data Pipeline & Model Inferences
+ArteriSense AI: Automated Test Suite - Data Pipeline & Model Inferences
 """
 
 import os

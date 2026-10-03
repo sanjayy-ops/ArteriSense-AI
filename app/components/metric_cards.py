@@ -1,5 +1,5 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/components/metric_cards.py
 Description: Custom styled clinical HUD widgets, risk probability gauges, and vitals cards.
 """
@@ -8,8 +8,11 @@ import streamlit as st
 import plotly.graph_objects as go
 
 
-def render_risk_gauge(probability, optimal_threshold=0.28):
+def render_risk_gauge(probability, optimal_threshold=0.28, threshold=None, **kwargs):
     """Renders a sleek medical radial risk probability dial."""
+    if threshold is not None:
+        optimal_threshold = threshold
+
     prob_pct = probability * 100
     
     if prob_pct >= 65:
@@ -85,6 +88,12 @@ def apply_custom_clinical_theme():
         background: radial-gradient(circle at 10% 10%, #0d131f 0%, #06090e 100%);
         color: #f1f5f9;
     }
+
+    /* Top Header Background */
+    header[data-testid="stHeader"] {
+        background: rgba(13, 19, 31, 0.85) !important;
+        backdrop-filter: blur(12px);
+    }
     
     /* Medical Cards */
     .clinical-card {
@@ -120,10 +129,55 @@ def apply_custom_clinical_theme():
     .badge-amber { background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.35); }
     .badge-rose { background: rgba(239, 68, 68, 0.15); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.35); }
     
-    /* Sidebar Styling */
+    /* High-Contrast Vibrant Sidebar Styling */
     section[data-testid="stSidebar"] {
-        background: #090e17 !important;
-        border-right: 1px solid rgba(255, 255, 255, 0.08);
+        background: #080d16 !important;
+        border-right: 1px solid rgba(56, 189, 248, 0.15);
+    }
+
+    section[data-testid="stSidebar"] a {
+        color: #e2e8f0 !important;
+        font-weight: 500 !important;
+        font-size: 13.5px !important;
+        border-radius: 8px !important;
+        padding: 8px 12px !important;
+        margin-bottom: 2px !important;
+        transition: all 0.15s ease-in-out !important;
+    }
+
+    section[data-testid="stSidebar"] a:hover {
+        color: #00f0ff !important;
+        background: rgba(0, 240, 255, 0.1) !important;
+    }
+
+    section[data-testid="stSidebar"] a[aria-current="page"] {
+        color: #00f0ff !important;
+        background: rgba(0, 240, 255, 0.18) !important;
+        border-left: 3px solid #00f0ff !important;
+        font-weight: 700 !important;
+    }
+
+    section[data-testid="stSidebar"] span, section[data-testid="stSidebar"] p {
+        color: #cbd5e1 !important;
+    }
+
+    /* Vibrant Clinical Action Buttons */
+    div.stButton > button {
+        background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%) !important;
+        color: #ffffff !important;
+        font-weight: 700 !important;
+        font-size: 14px !important;
+        border: 1px solid #38bdf8 !important;
+        border-radius: 8px !important;
+        padding: 10px 24px !important;
+        box-shadow: 0 4px 15px rgba(2, 132, 199, 0.4) !important;
+        transition: all 0.2s ease-in-out !important;
+    }
+
+    div.stButton > button:hover {
+        background: linear-gradient(135deg, #0369a1 0%, #0284c7 100%) !important;
+        box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6) !important;
+        transform: translateY(-1px);
     }
     </style>
     """, unsafe_allow_html=True)

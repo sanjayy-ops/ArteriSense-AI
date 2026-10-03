@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: app/pages/5_Actionable_Recourse.py
 Description: Actionable Counterfactual Recourse & Prescriptive AI Optimization Engine.
 """
@@ -17,12 +17,12 @@ sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 from components.metric_cards import apply_custom_clinical_theme
 from recourse_optimizer import ActionableRecourseEngine
 
-st.set_page_config(page_title="Actionable Recourse | AngioTwin AI", page_icon="🧬", layout="wide")
+st.set_page_config(page_title="Actionable Recourse | ArteriSense AI", page_icon="🧬", layout="wide")
 apply_custom_clinical_theme()
 
 st.title("🧬 Actionable Counterfactual Recourse (Prescriptive AI)")
 st.markdown("""
-Instead of merely telling a patient *"You have a high risk of CAD"*, AngioTwin AI's **Prescriptive Recourse Engine** 
+Instead of merely telling a patient *"You have a high risk of CAD"*, ArteriSense AI's **Prescriptive Recourse Engine** 
 solves an inverse constrained optimization problem to compute the **minimal, clinically feasible biomarker changes** 
 required to reverse the patient's ischemic trajectory below the safety line.
 """)

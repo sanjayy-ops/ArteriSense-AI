@@ -1,5 +1,5 @@
 """
-AngioTwin AI: Automated Test Suite - Counterfactual Recourse Optimization
+ArteriSense AI: Automated Test Suite - Counterfactual Recourse Optimization
 """
 
 import os

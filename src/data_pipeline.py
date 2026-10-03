@@ -1,5 +1,5 @@
 """
-CardioTwin-X: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
 Module: src/data_pipeline.py
 Description: Clinical data validation, biological zero handling, MICE imputation, and feature preparation.
 """
