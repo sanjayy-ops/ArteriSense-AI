@@ -1,7 +1,7 @@
 """
-ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/pages/4_Patient_Triage_Engine.py
-Description: Full-stack clinical patient intake, 3D coronary twin, Lead II ECG, SHAP attributions & SBAR report.
+Description: Full-stack clinical patient intake, 3D coronary support system, Lead II ECG, SHAP attributions & SBAR report.
 """
 
 import streamlit as st
@@ -25,7 +25,7 @@ from ecg_synthesizer import create_ecg_plot
 st.set_page_config(page_title="Patient Triage Engine | ArteriSense AI", page_icon="🫀", layout="wide")
 apply_custom_clinical_theme()
 
-st.title("🫀 Patient Triage & Coronary Digital Twin Engine")
+st.title("🫀 Patient Triage & Coronary Vascular Perfusion Model Engine")
 st.markdown("Real-time clinical inference, 3D anatomical coronary stenosis mapping, synthetic Lead II stress ECG, and SHAP explainability.")
 
 MODEL_PATH = os.path.join(os.path.dirname(__file__), "..", "..", "artifacts", "models", "champion_model.joblib")
@@ -149,7 +149,7 @@ with res_col1:
     """, unsafe_allow_html=True)
 
 with res_col2:
-    st.markdown("#### 3D Coronary Artery Digital Twin")
+    st.markdown("#### 3D Coronary Vascular Perfusion Model")
     fig_heart = render_arterisense_coronary_map(ca=in_ca, oldpeak=in_oldpeak, slope=in_slope, cp=in_cp, thalach=in_thalach)
     st.plotly_chart(fig_heart, use_container_width=True)
 

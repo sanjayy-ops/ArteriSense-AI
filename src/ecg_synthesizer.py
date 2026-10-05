@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: src/ecg_synthesizer.py
 Description: Parametric exercise electrocardiogram (Lead II) synthesizer with ST-depression and slope modeling.
 """

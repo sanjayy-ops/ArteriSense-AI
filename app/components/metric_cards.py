@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/components/metric_cards.py
 Description: Custom styled clinical HUD widgets, risk probability gauges, and vitals cards.
 """

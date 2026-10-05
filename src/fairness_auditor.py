@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: src/fairness_auditor.py
 Description: Demographic disparity auditing, sex-stratified False Negative Rate parity, and FairML compliance.
 """

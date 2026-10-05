@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/pages/2_Biomarker_Engineering.py
 Description: Clinical biomarker engineering, Rate-Pressure Product (RPP), and Duke Treadmill Score proxy.
 """

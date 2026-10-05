@@ -1,4 +1,4 @@
-# 🫀 ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+# 🫀 ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://streamlit.io/)
@@ -16,7 +16,7 @@ Over **99% of open-source cardiovascular ML repositories** follow a cookie-cutte
 **ArteriSense AI** bridges the gap between theoretical machine learning and **hospital-grade clinical reality**. It introduces an end-to-end clinical decision support platform engineered around:
 1. **Prescriptive Actionable Counterfactual Recourse**: Computing the minimal, feasible clinical biomarker modifications needed to shift an ischemic patient into the safety zone.
 2. **Asymmetric Cost-Utility Threshold Optimization**: Formal Decision Curve Analysis weighting false negatives $20\times$ more heavily than false positives ($C_{FN}:C_{FP} = 20:1$).
-3. **ArteriSense™ 3D Coronary Artery Digital Twin**: Visualizing fluoroscopy vessel calcification (`ca`) and subendocardial ST depression (`oldpeak`) directly across the Left Anterior Descending (LAD), Right Coronary Artery (RCA), and Left Circumflex (LCx) branches.
+3. **ArteriSense™ 3D Coronary Vascular Perfusion Model**: Visualizing fluoroscopy vessel calcification (`ca`) and subendocardial ST depression (`oldpeak`) directly across the Left Anterior Descending (LAD), Right Coronary Artery (RCA), and Left Circumflex (LCx) branches.
 4. **Physician SBAR Clinical Report & Local SHAP Waterfall**: Generating structured medical handoff notes (*Situation, Background, Assessment, Recommendation*) tied to patient-level attribution.
 5. **Demographic Bias & FairML Auditing**: Testing Disparate Impact and sex-stratified False Negative Rate (FNR) parity to eliminate historical female underdiagnosis in atypical angina.
 6. **Parametric Stress ECG Waveform Synthesizer**: Continuous Lead II electrophysiological waveform simulation reflecting ischemic ST depression in millimeters and slope.
@@ -35,7 +35,7 @@ Over **99% of open-source cardiovascular ML repositories** follow a cookie-cutte
                       │                                               │
                       ▼                                               ▼
          ┌─────────────────────────┐                     ┌─────────────────────────┐
-         │   CHAMPION ENSEMBLE     │                     │  ANGIOTWIN 3D DIGITAL   │
+         │   CHAMPION ENSEMBLE     │                     │  ARTERISENSE 3D VASCULAR MAP   │
          │   5-Fold Stratified CV  │                     │  Coronary Artery Tree   │
          │  ROC-AUC: 0.895 / 82%   │                     │  LAD, RCA, LCx Mapping  │
          └────────────┬────────────┘                     └────────────┬────────────┘
@@ -75,7 +75,7 @@ $$\text{Total Loss}(\tau) = C_{FN} \times FN(\tau) + C_{FP} \times FP(\tau)$$
 With $C_{FN}:C_{FP} = 20:1$, ArteriSense AI shifts the operating cutoff to $\tau^* \approx 0.28$, optimizing **Standardized Net Clinical Benefit** via Decision Curve Analysis (DCA):
 $$\text{Net Benefit}(\tau) = \frac{TP}{N} - \frac{FP}{N} \left( \frac{\tau}{1 - \tau} \right)$$
 
-### 3. ArteriSense™ 3D Coronary Artery Digital Twin
+### 3. ArteriSense™ 3D Coronary Vascular Perfusion Model
 Maps fluoroscopy vessels with $\ge 50\%$ diameter stenosis (`ca`: 0-3) and exercise ST depression (`oldpeak`) onto an interactive 3D myocardial vascular tree:
 * **LAD (Left Anterior Descending)**: Interventricular septal perfusion (stenosis mapped if $ca \ge 1$).
 * **RCA (Right Coronary Artery)**: Inferior wall & right ventricular supply (stenosis mapped if $ca \ge 2$).
@@ -130,7 +130,7 @@ ArteriSense-AI/
 │   │   ├── 1_Clinical_Cohort_EDA.py      # Biomarker epidemiology & correlates
 │   │   ├── 2_Biomarker_Engineering.py    # RPP & Duke Treadmill Score proxy
 │   │   ├── 3_Model_Benchmarking.py       # ROC, DCA curves & cost-utility slider
-│   │   ├── 4_Patient_Triage_Engine.py    # Clinical intake, 3D twin, ECG & SHAP
+│   │   ├── 4_Patient_Triage_Engine.py    # Clinical intake, 3D support system, ECG & SHAP
 │   │   ├── 5_Actionable_Recourse.py      # Prescriptive counterfactual trajectory
 │   │   └── 6_Demographic_Fairness.py     # FairML sex & age disparity audit
 │   └── main.py                           # Application executive landing portal

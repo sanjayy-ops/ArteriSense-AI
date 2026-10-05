@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: src/cost_utility_solver.py
 Description: Asymmetric clinical cost-utility threshold optimization and Decision Curve Analysis (DCA).
 """

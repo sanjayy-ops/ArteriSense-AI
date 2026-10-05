@@ -7,7 +7,7 @@ cd /d "%~dp0"
 
 echo ======================================================================
 echo   🫀  ArteriSense AI: Clinical Decision Support Platform
-echo   Actionable Cardiovascular Recourse ^& Coronary Digital Twin
+echo   Actionable Cardiovascular Recourse ^& Coronary Vascular Perfusion Model
 echo ======================================================================
 echo.
 

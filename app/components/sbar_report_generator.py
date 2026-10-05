@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/components/sbar_report_generator.py
 Description: Physician-ready structured SBAR (Situation, Background, Assessment, Recommendation) generator.
 """

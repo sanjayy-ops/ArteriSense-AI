@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/pages/1_Clinical_Cohort_EDA.py
 Description: Exploratory clinical epidemiology, biomarker distributions, and bivariate correlations.
 """

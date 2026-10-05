@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/pages/5_Actionable_Recourse.py
 Description: Actionable Counterfactual Recourse & Prescriptive AI Optimization Engine.
 """

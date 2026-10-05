@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/main.py
 Description: Main application landing hub, architectural overview, and clinical navigation.
 """
@@ -15,7 +15,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), "..", "app"))
 from components.metric_cards import apply_custom_clinical_theme
 
 st.set_page_config(
-    page_title="ArteriSense AI | Clinical Decision Twin",
+    page_title="ArteriSense AI | Clinical Decision Support",
     page_icon="🫀",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -28,16 +28,16 @@ st.markdown("""
 <div class="clinical-card">
     <div style="display: flex; justify-content: space-between; align-items: center;">
         <div>
-            <span class="clinical-badge badge-cyan">CLINICAL CORONARY AI & DECISION TWIN v2.4</span>
+            <span class="clinical-badge badge-cyan">CLINICAL CORONARY AI & DECISION SUPPORT v2.4</span>
             <span class="clinical-badge badge-emerald">5-FOLD STRATIFIED CV VALIDATED</span>
             <span class="clinical-badge badge-amber">FDA SAMD RESEARCH ARCHITECTURE</span>
             <h1 style="font-size: 34px; margin-top: 10px; margin-bottom: 4px; font-weight: 800;">
-                🫀 ArteriSense AI: Clinical Coronary Decision Twin & Actionable Recourse Platform
+                🫀 ArteriSense AI: Clinical Decision Support & Actionable Recourse Platform
             </h1>
             <p style="font-size: 15px; color: #94a3b8; max-width: 900px; line-height: 1.5;">
                 An explainable, multi-physics cardiovascular decision-support system modeling coronary artery disease. 
                 Couples calibrated machine learning ensembles with <strong>Actionable Counterfactual Recourse</strong>, 
-                <strong>3D Coronary Artery Digital Twin Mapping</strong>, and <strong>Asymmetric Clinical Cost-Utility Optimization</strong>.
+                <strong>3D Coronary Vascular Perfusion Mapping</strong>, and <strong>Asymmetric Clinical Cost-Utility Optimization</strong>.
             </p>
         </div>
     </div>

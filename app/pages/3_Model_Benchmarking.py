@@ -1,5 +1,5 @@
 """
-ArteriSense AI: Clinical Coronary Decision Twin & Actionable Cardiovascular Recourse Platform
+ArteriSense AI: Clinical Decision Support & Actionable Cardiovascular Recourse Platform
 Module: app/pages/3_Model_Benchmarking.py
 Description: Clinical benchmarking, 5-Fold Stratified Cross Validation, Calibration & Asymmetric Cost-Utility Optimizer.
 """
